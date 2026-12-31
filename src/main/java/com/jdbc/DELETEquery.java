@@ -9,7 +9,7 @@ public class DELETEquery {
     public static void main(String[] args) {
         String url = "jdbc:mysql://localhost:3306/jdbc_learning";
         String username = "jdbc_user";
-        String password = "JayJdbc@2026";
+        String password = "Jdbc@2026";
 
         try{
             Connection connection = DriverManager.getConnection(url,username,password);
