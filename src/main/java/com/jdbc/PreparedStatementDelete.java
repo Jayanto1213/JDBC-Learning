@@ -27,7 +27,7 @@ public class PreparedStatementDelete {
             int rows = ps.executeUpdate();
 
             if (rows>0){
-                System.out.println(rows+"Deleted the data of ID : "+id);
+                System.out.println(rows+"student record deleted successfully. ID: "+id);
             }
             else {
                 System.out.println("ID not present");
