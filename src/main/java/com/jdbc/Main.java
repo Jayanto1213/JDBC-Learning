@@ -9,13 +9,9 @@ public class Main {
 
     public static void main(String[] args) {
 
-        String url = "jdbc:mysql://localhost:3306/jdbc_learning";
-        String username ="jdbc_user";
-        String password = "Jdbc@2026";
 
         try {
-            Connection connection =
-                    DriverManager.getConnection(url, username, password);
+            Connection connection =DBConnection.getConnection();
 
             System.out.println("Database connected successfully!");
 
